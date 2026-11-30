@@ -1,6 +1,6 @@
 import React from "react";
 import "../../App.css";
-import PdfViewer from "../PDFViewer";
+import PdfViewer from "./Childsafety";
 
 
 export default function Example() {
